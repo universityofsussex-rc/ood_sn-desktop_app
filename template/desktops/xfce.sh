@@ -2,7 +2,7 @@
 # SN desktop (xfce) launcher for OOD bc_desktop
 
 # --- Per-job runtime dir -------------------------------------------------
-export XDG_RUNTIME_DIR="$(mktemp -d -p /tmp "xdg_runtime.${UID}.XXXXXX")"
+export XDG_RUNTIME_DIR="$(mktemp -d -p /tmp "xdg_runtime.${USER}.${SGE_JOB_ID}")"
 chmod 700 "$XDG_RUNTIME_DIR"
 export ICEAUTHORITY="${XDG_RUNTIME_DIR}/ICEauthority"
 
